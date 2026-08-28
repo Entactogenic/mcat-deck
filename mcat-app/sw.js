@@ -1,7 +1,7 @@
 /* MCAT Deck service worker — offline shell + font caching.
    Bump CACHE when you change any file, so phones pick up the new version. */
 
-var CACHE = "mcat-deck-v2";
+var CACHE = "mcat-deck-v3";
 
 var SHELL = [
   "./",

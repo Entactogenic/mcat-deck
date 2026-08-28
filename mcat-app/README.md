@@ -65,6 +65,35 @@ The "due" badge at the top is how many cards are ready right now. When it hits
 zero you're done for the day — that's the point of the scheduling, and cramming
 past it is worth less than coming back tomorrow.
 
+## Arena
+
+The crossed-swords icon in the top bar. Five enemy casters per match; each one is
+casting a card, and you interrupt by **typing the answer** — no multiple choice.
+
+Every card carries 2–4 required concepts with synonym lists. Your typed answer is
+normalized (superscripts, Greek letters, spacing all flattened) and scored against
+them. Damage scales with the fraction of concepts you land: all of them is a clean
+interrupt for 20, half is a partial, none and the cast goes off and hits you. Damage
+taken ramps 12% per caster — that's the dampening.
+
+Cooldowns, one match each unless noted:
+
+- **Power Word: Shield** — absorbs the next hit entirely.
+- **Penance** (×2) — reveals one concept you haven't written yet. Caps that card at 75%.
+- **Fade** — skip the caster, no damage either way.
+
+Rating starts at 1500 and moves ±10–40 on the result, weighted by concept accuracy.
+Tiers follow the real ladder: Combatant 1000/1200, Challenger 1400/1600, Rival
+1800/1950, Duelist 2100, Elite 2300, and the Gladiator counter starts at 2300.
+
+**The grader is a keyword matcher, not a reader.** It will occasionally mark a right
+answer wrong when you phrase something it doesn't have a synonym for. That's what the
+**"I actually had this"** button is for — it awards full credit and fixes the damage
+retroactively. If a card misjudges you twice, flag it and I'll widen its synonyms.
+
+Missed cards drop back to box 0 and return in your normal review the same day, so the
+arena and the flashcards share one schedule rather than competing.
+
 ## Two things worth knowing
 
 **Progress lives on the device.** It's stored in the browser, not in an account.
